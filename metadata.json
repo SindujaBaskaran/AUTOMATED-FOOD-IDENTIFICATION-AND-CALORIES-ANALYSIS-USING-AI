@@ -1,0 +1,8 @@
+
+{
+  "name": "NutriAI - Advanced Health & Diet Assistant",
+  "description": "A comprehensive nutrition management system featuring AI food recognition, BMI analysis, personalized diet plans, and a smart chatbot.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
